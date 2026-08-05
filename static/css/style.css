@@ -1,0 +1,557 @@
+/* ==========================
+   GOOGLE FONT
+========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+:root{
+
+    --primary:#0F4C81;
+    --secondary:#00B4D8;
+    --accent:#FFD166;
+    --white:#ffffff;
+    --text:#EAF4F4;
+    --dark:#081420;
+    --glass:rgba(255,255,255,.12);
+
+}
+
+body{
+
+    overflow-x:hidden;
+    color:var(--white);
+    background:#000;
+
+}
+
+/* ==========================
+   VIDEO
+========================== */
+
+#bg-video{
+
+    position:fixed;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    z-index:-3;
+
+    transition:.5s;
+
+}
+
+/* ==========================
+   OVERLAY
+========================== */
+
+.overlay{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:linear-gradient(
+    rgba(4,20,35,.55),
+    rgba(4,20,35,.75));
+
+    z-index:-2;
+
+    transition:.5s;
+
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+
+header{
+
+    width:100%;
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    z-index:999;
+
+}
+
+.navbar{
+
+    width:90%;
+
+    margin:20px auto;
+
+    padding:18px 45px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:60px;
+
+    transition:.4s;
+
+}
+
+.navbar:hover{
+
+    background:rgba(255,255,255,.15);
+
+    transform:translateY(-2px);
+
+    box-shadow:0 10px 35px rgba(0,0,0,.35);
+
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    font-size:30px;
+
+    font-weight:700;
+
+    color:white;
+
+}
+
+.logo i{
+
+    color:var(--accent);
+
+    font-size:34px;
+
+}
+
+.nav-links{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:40px;
+
+}
+
+.nav-links a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:17px;
+
+    font-weight:500;
+
+    transition:.35s;
+
+    position:relative;
+
+}
+
+.nav-links a::after{
+
+    content:"";
+
+    position:absolute;
+
+    bottom:-8px;
+
+    left:0;
+
+    width:0;
+
+    height:2px;
+
+    background:var(--accent);
+
+    transition:.4s;
+
+}
+
+.nav-links a:hover::after{
+
+    width:100%;
+
+}
+
+.nav-links a:hover{
+
+    color:var(--accent);
+
+}
+
+.book-btn{
+
+    text-decoration:none;
+
+    color:white;
+
+    padding:13px 28px;
+
+    border-radius:40px;
+
+    background:linear-gradient(135deg,
+    var(--secondary),
+    var(--primary));
+
+    transition:.35s;
+
+    font-weight:600;
+
+}
+
+.book-btn:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 12px 30px rgba(0,180,216,.45);
+
+}
+
+/* ==========================
+   HERO
+========================== */
+
+.hero{
+
+    height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:0 20px;
+
+}
+
+.hero h3{
+
+    letter-spacing:5px;
+
+    color:var(--accent);
+
+    margin-bottom:15px;
+
+    font-weight:500;
+
+}
+
+.hero h1{
+
+    font-size:82px;
+
+    font-weight:800;
+
+    line-height:1.15;
+
+    margin-bottom:25px;
+
+    text-shadow:0 10px 35px rgba(0,0,0,.4);
+
+}
+
+.hero h1 span{
+
+    display:block;
+
+    background:linear-gradient(90deg,
+    var(--accent),
+    #ffffff);
+
+    -webkit-background-clip:text;
+
+    -webkit-text-fill-color:transparent;
+
+}
+
+.hero p{
+
+    max-width:760px;
+
+    font-size:20px;
+
+    line-height:1.8;
+
+    color:var(--text);
+
+    margin-bottom:45px;
+
+}
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+}
+
+.btn-primary{
+
+    text-decoration:none;
+
+    color:white;
+
+    padding:18px 40px;
+
+    border-radius:50px;
+
+    background:linear-gradient(
+    135deg,
+    var(--secondary),
+    var(--primary));
+
+    transition:.4s;
+
+    font-weight:600;
+
+}
+
+.btn-primary:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 18px 35px rgba(0,180,216,.45);
+
+}
+
+.btn-secondary{
+
+    text-decoration:none;
+
+    color:white;
+
+    padding:18px 40px;
+
+    border:2px solid rgba(255,255,255,.4);
+
+    border-radius:50px;
+
+    backdrop-filter:blur(10px);
+
+    transition:.4s;
+
+}
+
+.btn-secondary:hover{
+
+    background:rgba(255,255,255,.18);
+
+    border-color:var(--accent);
+
+    transform:translateY(-5px);
+
+}
+
+/* ==========================
+   SCROLL ICON
+========================== */
+
+.scroll-down{
+
+    position:absolute;
+
+    bottom:30px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    font-size:28px;
+
+    color:var(--accent);
+
+    animation:float 2s infinite;
+
+}
+
+@keyframes float{
+
+    0%{
+
+        transform:translate(-50%,0);
+
+    }
+
+    50%{
+
+        transform:translate(-50%,12px);
+
+    }
+
+    100%{
+
+        transform:translate(-50%,0);
+
+    }
+
+}
+
+/* ==========================
+   VIDEO DIM ON NAVBAR HOVER
+========================== */
+
+body:has(.navbar:hover) .overlay{
+
+    background:rgba(0,0,0,.75);
+
+}
+
+body:has(.navbar:hover) #bg-video{
+
+    filter:brightness(.55) blur(1px);
+
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:992px){
+
+.hero h1{
+
+font-size:58px;
+
+}
+
+.navbar{
+
+padding:15px 25px;
+
+}
+
+.nav-links{
+
+gap:20px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.navbar{
+
+flex-direction:column;
+
+gap:20px;
+
+border-radius:25px;
+
+}
+
+.nav-links{
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+}
+
+.hero h1{
+
+font-size:46px;
+
+}
+
+.hero p{
+
+font-size:17px;
+
+}
+
+.hero-buttons{
+
+flex-direction:column;
+
+width:100%;
+
+align-items:center;
+
+}
+
+.btn-primary,
+.btn-secondary{
+
+width:250px;
+text-align:center;
+
+}
+
+}
+
+@media(max-width:500px){
+
+.hero h1{
+
+font-size:36px;
+
+}
+
+.hero h3{
+
+font-size:13px;
+
+letter-spacing:3px;
+
+}
+
+.logo{
+
+font-size:24px;
+
+}
+
+.nav-links a{
+
+font-size:15px;
+
+}
+
+}
